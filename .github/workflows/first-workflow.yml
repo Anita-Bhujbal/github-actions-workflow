@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Welcome Message
-        run: echo "Hello again from GitHub Actions!"
+        run: echo "Hello, from GitHub Actions!"
 
       - name: Show Current Date
         run: date
